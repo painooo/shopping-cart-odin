@@ -5,7 +5,7 @@ export default function ProductCard({add, product}) {
     <>
       <Link to={`/shop/${product.id-1}`}>
         <img src={product.image}/>
-        <p>{product.rating.rate}</p>
+        <p>{product.rating.rate}/5 stars</p>
         <p>{product.price}</p>
         <p>{product.title}</p>
       </Link>
